@@ -1,0 +1,90 @@
+{
+  "four": {
+    "all": {
+      "questions": 64,
+      "gold_titles": 128,
+      "visible_titles": 102,
+      "all_gold_titles": 39,
+      "gold_sentences": 160,
+      "visible_sentences": 123,
+      "all_gold_sentences": 35,
+      "no_gold_sentence_visible": 1,
+      "sentence_partially_visible": 3,
+      "sentence_beyond_excerpt": 2,
+      "sentence_outside_retrieved_titles": 32,
+      "unresolvable_references": 0
+    },
+    "type/bridge": {
+      "questions": 57,
+      "gold_titles": 114,
+      "visible_titles": 92,
+      "all_gold_titles": 36,
+      "gold_sentences": 142,
+      "visible_sentences": 109,
+      "all_gold_sentences": 32,
+      "no_gold_sentence_visible": 1,
+      "sentence_partially_visible": 3,
+      "sentence_beyond_excerpt": 2,
+      "sentence_outside_retrieved_titles": 28,
+      "unresolvable_references": 0
+    },
+    "type/comparison": {
+      "questions": 7,
+      "gold_titles": 14,
+      "visible_titles": 10,
+      "all_gold_titles": 3,
+      "gold_sentences": 18,
+      "visible_sentences": 14,
+      "all_gold_sentences": 3,
+      "no_gold_sentence_visible": 0,
+      "sentence_partially_visible": 0,
+      "sentence_beyond_excerpt": 0,
+      "sentence_outside_retrieved_titles": 4,
+      "unresolvable_references": 0
+    }
+  },
+  "ten": {
+    "all": {
+      "questions": 64,
+      "gold_titles": 128,
+      "visible_titles": 128,
+      "all_gold_titles": 64,
+      "gold_sentences": 160,
+      "visible_sentences": 154,
+      "all_gold_sentences": 58,
+      "no_gold_sentence_visible": 0,
+      "sentence_partially_visible": 4,
+      "sentence_beyond_excerpt": 2,
+      "sentence_outside_retrieved_titles": 0,
+      "unresolvable_references": 0
+    },
+    "type/bridge": {
+      "questions": 57,
+      "gold_titles": 114,
+      "visible_titles": 114,
+      "all_gold_titles": 57,
+      "gold_sentences": 142,
+      "visible_sentences": 136,
+      "all_gold_sentences": 51,
+      "no_gold_sentence_visible": 0,
+      "sentence_partially_visible": 4,
+      "sentence_beyond_excerpt": 2,
+      "sentence_outside_retrieved_titles": 0,
+      "unresolvable_references": 0
+    },
+    "type/comparison": {
+      "questions": 7,
+      "gold_titles": 14,
+      "visible_titles": 14,
+      "all_gold_titles": 7,
+      "gold_sentences": 18,
+      "visible_sentences": 18,
+      "all_gold_sentences": 7,
+      "no_gold_sentence_visible": 0,
+      "sentence_partially_visible": 0,
+      "sentence_beyond_excerpt": 0,
+      "sentence_outside_retrieved_titles": 0,
+      "unresolvable_references": 0
+    }
+  }
+}
