@@ -1,0 +1,63 @@
+{
+  "arm": "four",
+  "status": "post_hoc_development_sensitivity",
+  "scope": "Prompted by CV1 binary EM ties. Both context arms reuse the same 64 questions. This is an offline four-graph outcome diagnostic, not a new primary endpoint or independent replication. Conditioning edit changes the other edge from off to on. A and B share the same second-order interaction per item; their absolute credit changes coincide algebraically.",
+  "metrics": {
+    "em": {
+      "questions": 64,
+      "nonadditive_questions": 13,
+      "edges": {
+        "A": {
+          "positive_to_negative": 0,
+          "negative_to_positive": 0,
+          "zero_to_nonzero": 4,
+          "nonzero_to_zero": 9,
+          "both_zero": 49,
+          "same_strict_sign": 2,
+          "strict_sign_flips": 0,
+          "mean_absolute_credit_change": 0.203125,
+          "mean_absolute_credit_change_exact": "13/64"
+        },
+        "B": {
+          "positive_to_negative": 0,
+          "negative_to_positive": 0,
+          "zero_to_nonzero": 6,
+          "nonzero_to_zero": 7,
+          "both_zero": 47,
+          "same_strict_sign": 4,
+          "strict_sign_flips": 0,
+          "mean_absolute_credit_change": 0.203125,
+          "mean_absolute_credit_change_exact": "13/64"
+        }
+      }
+    },
+    "token_f1_exact": {
+      "questions": 64,
+      "nonadditive_questions": 14,
+      "edges": {
+        "A": {
+          "positive_to_negative": 0,
+          "negative_to_positive": 0,
+          "zero_to_nonzero": 2,
+          "nonzero_to_zero": 10,
+          "both_zero": 47,
+          "same_strict_sign": 5,
+          "strict_sign_flips": 0,
+          "mean_absolute_credit_change": 0.1490451388888889,
+          "mean_absolute_credit_change_exact": "1717/11520"
+        },
+        "B": {
+          "positive_to_negative": 0,
+          "negative_to_positive": 0,
+          "zero_to_nonzero": 4,
+          "nonzero_to_zero": 8,
+          "both_zero": 44,
+          "same_strict_sign": 8,
+          "strict_sign_flips": 0,
+          "mean_absolute_credit_change": 0.1490451388888889,
+          "mean_absolute_credit_change_exact": "1717/11520"
+        }
+      }
+    }
+  }
+}
