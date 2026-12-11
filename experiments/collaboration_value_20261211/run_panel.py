@@ -17,8 +17,10 @@ def main():
                      default=["direct", "independent", "relay", "relay_a", "relay_b", "strong"])
     cli.add_argument("--strong-precision", choices=["none", "nf4"], default="none")
     cli.add_argument("--preflight-seconds", required=True, type=float)
+    cli.add_argument("--budget-seconds", default=10800, type=float,
+                     help="Remaining GPU process budget for this panel, including its own preflight")
     args = cli.parse_args()
-    if not 0 <= args.preflight_seconds < 10800:
+    if not 0 <= args.preflight_seconds < args.budget_seconds <= 10800:
         cli.error("invalid preflight accounting")
     root = args.private
     panel = root / "panel.jsonl"
@@ -27,9 +29,10 @@ def main():
         raise ValueError("incomplete input")
     ledger_path = root / "execution.json"
     ledger = json.loads(ledger_path.read_text(encoding="utf-8")) if ledger_path.exists() else {
-        "max_gpu_seconds": 10800, "preflight_seconds": args.preflight_seconds, "attempts": []}
-    if ledger["preflight_seconds"] != args.preflight_seconds:
-        raise ValueError("cannot silently change preflight costs")
+        "max_gpu_seconds": args.budget_seconds, "preflight_seconds": args.preflight_seconds, "attempts": []}
+    if (ledger["preflight_seconds"] != args.preflight_seconds
+            or ledger["max_gpu_seconds"] != args.budget_seconds):
+        raise ValueError("cannot silently change the registered budget or preflight costs")
     def save():
         write_atomic(ledger_path, json.dumps(ledger, indent=2) + "\n")
     for cell in args.cells:
@@ -40,7 +43,7 @@ def main():
             continue
         if any("seconds" not in x for x in ledger["attempts"]):
             raise RuntimeError("prior worker cost must be reconciled before restart")
-        remaining = 10800 - ledger["preflight_seconds"] - sum(x["seconds"] for x in ledger["attempts"])
+        remaining = ledger["max_gpu_seconds"] - ledger["preflight_seconds"] - sum(x["seconds"] for x in ledger["attempts"])
         if remaining <= 0:
             raise RuntimeError("stage GPU budget exhausted")
         strong = cell == "strong"
