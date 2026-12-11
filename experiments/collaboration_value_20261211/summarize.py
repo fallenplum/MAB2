@@ -28,6 +28,7 @@ def score(root):
     gold = {i: k["answer"] for i, k in keys.items()}
     systems, predictions, indicators = {}, {}, {}
     versions = set()
+    relay_rows = indexed_rows(root / "relay.jsonl")
     for cell in CELLS:
         records = indexed_rows(root / (cell + ".jsonl"))
         if set(records) != set(keys):
@@ -41,6 +42,15 @@ def score(root):
             calls = r["reused_note_calls"] + r["calls"]
             if [c["role"] for c in calls] != SERVICE_ROLES[cell]:
                 raise ValueError(f"unexpected role sequence in {cell}")
+            expected_reuse = SERVICE_ROLES[cell][:1] if cell in ("relay_a", "relay_b") else []
+            if [c["role"] for c in r["reused_note_calls"]] != expected_reuse:
+                raise ValueError(f"incorrect incremental cost attribution in {cell}")
+            for note in r["reused_note_calls"]:
+                original = [c for c in relay_rows[i]["calls"] if c["role"] == note["role"]]
+                if original != [note]:
+                    raise ValueError(f"altered inherited note or price in {cell}")
+            if r["incremental_calls"] != len(r["calls"]) or r["service_calls"] != len(calls):
+                raise ValueError(f"inconsistent reported call count in {cell}")
             bench_calls.extend(calls)
             new_calls.extend(r["calls"])
             versions.add(r["inference_code"])
