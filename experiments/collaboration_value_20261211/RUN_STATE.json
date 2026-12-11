@@ -1,0 +1,29 @@
+{
+  "phase": "CV1_AND_CV2_DEVELOPMENT_COMPLETE",
+  "project": "MAB2",
+  "branch": "collaboration-value-20261211",
+  "development_questions": 64,
+  "context_conditions": [
+    4,
+    10
+  ],
+  "systems_per_condition": 6,
+  "paired_outputs": 768,
+  "actual_logical_model_calls": 1280,
+  "training_jobs": 0,
+  "development_quality_gate": false,
+  "context_extension_directional_gate": false,
+  "independent_confirmation_opened": false,
+  "same_questions_across_arms": true,
+  "stage_gpu_process_hours_including_preflight": 0.262664483350118,
+  "combined_stage_cap_gpu_hours": 3,
+  "route_decision": "Archive the universal two-note recommendation for these checkpoints. Keep the graph-credit question open.",
+  "next_scientific_question": "Can genuinely complementary model roles help real multi-hop inference against a strong direct reader and independent sampling under full costs? Test a fresh development block with common evidence before evaluating an online revalidation policy.",
+  "study_limitations": [
+    "one task and one seed",
+    "shared small checkpoint",
+    "strong reference checkpoint quantized",
+    "same questions under both contexts",
+    "offline labeled credit is not an online control signal"
+  ]
+}
