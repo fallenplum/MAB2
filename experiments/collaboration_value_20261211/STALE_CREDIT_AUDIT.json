@@ -1,0 +1,137 @@
+{
+  "scope": "Offline descriptive EM loss from reusing an exactly known prior per-question credit. The best action uses labeled counterfactuals. No deployable policy, expected future loss or revalidation-cost benefit is measured.",
+  "edits": {
+    "other_off_to_on": {
+      "drop_on_tie": {
+        "edges": {
+          "A": {
+            "old_credit_ties": 53,
+            "new_credit_ties": 58,
+            "harmful_drop": 3,
+            "harmful_keep": 0,
+            "harm_after_old_tie": 3,
+            "harm_after_strict_flip": 0,
+            "stale_correct": 30,
+            "best_new_background_correct": 33,
+            "n": 64,
+            "lost_correct": 3,
+            "loss_em_pp": 4.6875
+          },
+          "B": {
+            "old_credit_ties": 53,
+            "new_credit_ties": 54,
+            "harmful_drop": 4,
+            "harmful_keep": 0,
+            "harm_after_old_tie": 4,
+            "harm_after_strict_flip": 0,
+            "stale_correct": 31,
+            "best_new_background_correct": 35,
+            "n": 64,
+            "lost_correct": 4,
+            "loss_em_pp": 6.25
+          }
+        },
+        "distinct_questions_harmed": 5,
+        "distinct_questions": 64
+      },
+      "keep_on_tie": {
+        "edges": {
+          "A": {
+            "old_credit_ties": 53,
+            "new_credit_ties": 58,
+            "harmful_drop": 0,
+            "harmful_keep": 1,
+            "harm_after_old_tie": 1,
+            "harm_after_strict_flip": 0,
+            "stale_correct": 32,
+            "best_new_background_correct": 33,
+            "n": 64,
+            "lost_correct": 1,
+            "loss_em_pp": 1.5625
+          },
+          "B": {
+            "old_credit_ties": 53,
+            "new_credit_ties": 54,
+            "harmful_drop": 0,
+            "harmful_keep": 2,
+            "harm_after_old_tie": 2,
+            "harm_after_strict_flip": 0,
+            "stale_correct": 33,
+            "best_new_background_correct": 35,
+            "n": 64,
+            "lost_correct": 2,
+            "loss_em_pp": 3.125
+          }
+        },
+        "distinct_questions_harmed": 2,
+        "distinct_questions": 64
+      }
+    },
+    "other_on_to_off_sensitivity": {
+      "drop_on_tie": {
+        "edges": {
+          "A": {
+            "old_credit_ties": 58,
+            "new_credit_ties": 53,
+            "harmful_drop": 5,
+            "harmful_keep": 0,
+            "harm_after_old_tie": 5,
+            "harm_after_strict_flip": 0,
+            "stale_correct": 29,
+            "best_new_background_correct": 34,
+            "n": 64,
+            "lost_correct": 5,
+            "loss_em_pp": 7.8125
+          },
+          "B": {
+            "old_credit_ties": 54,
+            "new_credit_ties": 53,
+            "harmful_drop": 4,
+            "harmful_keep": 0,
+            "harm_after_old_tie": 4,
+            "harm_after_strict_flip": 0,
+            "stale_correct": 30,
+            "best_new_background_correct": 34,
+            "n": 64,
+            "lost_correct": 4,
+            "loss_em_pp": 6.25
+          }
+        },
+        "distinct_questions_harmed": 5,
+        "distinct_questions": 64
+      },
+      "keep_on_tie": {
+        "edges": {
+          "A": {
+            "old_credit_ties": 58,
+            "new_credit_ties": 53,
+            "harmful_drop": 0,
+            "harmful_keep": 4,
+            "harm_after_old_tie": 4,
+            "harm_after_strict_flip": 0,
+            "stale_correct": 30,
+            "best_new_background_correct": 34,
+            "n": 64,
+            "lost_correct": 4,
+            "loss_em_pp": 6.25
+          },
+          "B": {
+            "old_credit_ties": 54,
+            "new_credit_ties": 53,
+            "harmful_drop": 0,
+            "harmful_keep": 3,
+            "harm_after_old_tie": 3,
+            "harm_after_strict_flip": 0,
+            "stale_correct": 31,
+            "best_new_background_correct": 34,
+            "n": 64,
+            "lost_correct": 3,
+            "loss_em_pp": 4.6875
+          }
+        },
+        "distinct_questions_harmed": 5,
+        "distinct_questions": 64
+      }
+    }
+  }
+}
