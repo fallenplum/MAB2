@@ -96,7 +96,7 @@ def score(root):
             "edges": edge_tables, "predefined_quality_gate_passed": quality_gate,
             "strong_dominates_relay_by_axis": dominates, "execution": execution,
             "total_gpu_process_hours_including_preflight": actual_seconds / 3600,
-            "cap_hours": 3, "inference_code": versions.pop()}
+            "cap_hours": execution.get("max_gpu_seconds", 10800) / 3600, "inference_code": versions.pop()}
 
 
 if __name__ == "__main__":
