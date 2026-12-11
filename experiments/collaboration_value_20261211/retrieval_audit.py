@@ -12,7 +12,7 @@ from infer import digest, indexed_rows
 from panel import PANEL_SIZE, answer_score, array_items, normalize
 
 
-def coverage(row, blind):
+def coverage(row, blind, document_count=4):
     if row["question"] != blind["question"]:
         raise ValueError("Question differs between the source and blind panel")
     documents = dict(row["context"])
@@ -23,7 +23,7 @@ def coverage(row, blind):
     # Use sentence offsets so repeated sentence text cannot create a false hit.
     words_shown = {}
     blocks = blind["context"].split("\n\n")
-    if len(blocks) != min(4, len(documents)):
+    if len(blocks) != min(document_count, len(documents)):
         raise ValueError("Unexpected count of frozen evidence blocks")
     for block in blocks:
         matches = []
@@ -67,7 +67,7 @@ def coverage(row, blind):
     return counts
 
 
-def audit(source, panel, predictions):
+def audit(source, panel, predictions, document_count=4):
     if len(panel) != PANEL_SIZE:
         raise ValueError(f"Expected all {PANEL_SIZE} panel rows")
     for label, rows in predictions.items():
@@ -85,7 +85,7 @@ def audit(source, panel, predictions):
         if uid in found:
             raise ValueError("Duplicate selected official ID")
         found.add(uid)
-        counts = coverage(row, panel[uid])
+        counts = coverage(row, panel[uid], document_count)
         kind = row["type"]
         if kind not in ("bridge", "comparison"):
             raise ValueError("Unknown HotpotQA question type")
@@ -116,13 +116,15 @@ def audit(source, panel, predictions):
                                  for label, v in sorted(outcomes[group].items())}
         results[group] = sample
     return {"scope": "Frozen retrieval coverage; official supporting facts are annotated evidence, "
-                     "not an exhaustive list of sufficient evidence.", "groups": results}
+                     "not an exhaustive list of sufficient evidence.", "document_limit": document_count,
+            "groups": results}
 
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--source", type=Path, required=True)
     cli.add_argument("--panel", type=Path, required=True)
+    cli.add_argument("--documents", choices=(4, 10), default=4, type=int)
     cli.add_argument("--prediction", action="append", default=[], metavar="LABEL=FILE")
     cli.add_argument("--out", type=Path, required=True)
     args = cli.parse_args()
@@ -132,7 +134,7 @@ def main():
         if not sep or not label or not path or label in predictions:
             cli.error("Each prediction needs a distinct label and a path")
         predictions[label] = indexed_rows(Path(path))
-    result = audit(args.source, indexed_rows(args.panel), predictions)
+    result = audit(args.source, indexed_rows(args.panel), predictions, args.documents)
     args.out.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n", encoding="utf-8")
 
 
