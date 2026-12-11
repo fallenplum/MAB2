@@ -91,7 +91,7 @@ def content_hash(row):
                              separators=(",", ":")) + "\n")
 
 
-def retrieve(question, documents):
+def retrieve(question, documents, top_k=4):
     """BM25 with title once, all body sentences, k1=1.2, b=0.75, unique query terms."""
     if not documents:
         raise ValueError("No candidate evidence documents")
@@ -110,7 +110,7 @@ def retrieve(question, documents):
             idf = math.log1p((len(documents) - df[term] + 0.5) / (df[term] + 0.5))
             score += idf * 2.2 * count[term] / (count[term] + norm)
         scores.append(score)
-    top = sorted(range(len(documents)), key=lambda i: (-scores[i], i))[:4]
+    top = sorted(range(len(documents)), key=lambda i: (-scores[i], i))[:top_k]
     return "\n\n".join(f"[{documents[i][0]}] " + " ".join(bodies[i].split()[:100])
                         for i in top)
 
