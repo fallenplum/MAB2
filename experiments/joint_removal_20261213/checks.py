@@ -4,7 +4,7 @@ import math
 from worker import (ANSWER, ROLE_A, ROLE_B, CAP, MODELS, READERS, TASKS, SIZES,
                     code_id, digest, messages, masked_notes, read_panel, read_traces, seed_for)
 from infer import ANSWER_CAP, NOTE_CAP
-from panel import question_hash
+from panel import digest as text_digest, question_hash
 
 
 def require(condition, reason):
@@ -98,6 +98,12 @@ def process_ledger(history):
                 attempts=[{k: a[k] for k in ("reader", "model", "status", "elapsed_seconds")} for a in attempts])
 
 
+def verify_panel_receipt(path, expected_digest):
+    # prepare.materialize hashes UTF-8 JSONL bytes directly. The worker's
+    # digest is for structured observations and would quote this string again.
+    require(text_digest(path.read_bytes().decode("utf-8")) == expected_digest, "prepared panel differs")
+
+
 def checked_study(root, models):
     ledger = process_ledger(json.loads((root / "execution.json").read_bytes()))
     receipt = json.loads((root / "preparation.json").read_bytes())
@@ -108,8 +114,7 @@ def checked_study(root, models):
     seen = set()
     for task in TASKS:
         panel = read_panel(root / task)
-        require(digest((root / task / "panel.jsonl").read_text(encoding="utf-8")) == receipt[task]["blind_digest"],
-                "prepared panel differs")
+        verify_panel_receipt(root / task / "panel.jsonl", receipt[task]["blind_digest"])
         group = {question_hash(r["question"]) for r in panel}
         require(len(group) == 256 and not seen.intersection(group), "repeated question")
         seen.update(group)
