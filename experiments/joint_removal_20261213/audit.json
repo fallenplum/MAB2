@@ -1,0 +1,539 @@
+{
+  "development_only": true,
+  "evidence_screen": false,
+  "results": {
+    "2wiki": {
+      "large": {
+        "all_eligible": {
+          "change": 42,
+          "harm": 6,
+          "repair": 13
+        },
+        "common_history": {
+          "calls": 1280,
+          "empty_outputs": 0,
+          "generation_seconds": 412.2690952999692,
+          "input_tokens": 558205,
+          "limit_reached": 236,
+          "output_tokens": 22961,
+          "service_seconds": 413.3520447000046,
+          "total_tokens": 581166
+        },
+        "eligible": 125,
+        "evidence_beats_all_by_harm_count": false,
+        "incremental_cap_tokens": 13346,
+        "methods": {
+          "cheapest": {
+            "expected_incremental": {
+              "allocated_service_seconds": 13.603624472926336,
+              "input_tokens": 12221.0,
+              "output_tokens": 181.66666666666666
+            },
+            "expected_total_service_seconds": 426.955669172931,
+            "expected_total_tokens": 593568.6666666666,
+            "found": {
+              "change": 7.666666666666667,
+              "harm": 1.5,
+              "repair": 0.0
+            },
+            "harm_recall": 0.25,
+            "harms_per_1k_incremental_tokens": 0.12094173296065362,
+            "tied_blocks": 5,
+            "total_calls": 1311
+          },
+          "copy": {
+            "expected_incremental": {
+              "allocated_service_seconds": 12.76769732812833,
+              "input_tokens": 12423.75,
+              "output_tokens": 194.5
+            },
+            "expected_total_service_seconds": 426.119742028133,
+            "expected_total_tokens": 593784.25,
+            "found": {
+              "change": 17.416666666666668,
+              "harm": 2.4166666666666665,
+              "repair": 5.5
+            },
+            "harm_recall": 0.40277777777777773,
+            "harms_per_1k_incremental_tokens": 0.19152153956901047,
+            "tied_blocks": 21,
+            "total_calls": 1311
+          },
+          "evidence": {
+            "expected_incremental": {
+              "allocated_service_seconds": 14.601063614583836,
+              "input_tokens": 12430.166666666666,
+              "output_tokens": 130.66666666666666
+            },
+            "expected_total_service_seconds": 427.95310831458846,
+            "expected_total_tokens": 593726.8333333334,
+            "found": {
+              "change": 9.5,
+              "harm": 1.8333333333333333,
+              "repair": 4.5
+            },
+            "harm_recall": 0.3055555555555555,
+            "harms_per_1k_incremental_tokens": 0.14595634578385192,
+            "tied_blocks": 10,
+            "total_calls": 1311
+          },
+          "length": {
+            "expected_incremental": {
+              "allocated_service_seconds": 14.013301902079547,
+              "input_tokens": 12424.833333333334,
+              "output_tokens": 123.0
+            },
+            "expected_total_service_seconds": 427.3653466020842,
+            "expected_total_tokens": 593713.8333333334,
+            "found": {
+              "change": 5.833333333333333,
+              "harm": 1.0,
+              "repair": 4.0
+            },
+            "harm_recall": 0.16666666666666666,
+            "harms_per_1k_incremental_tokens": 0.07969503367115172,
+            "tied_blocks": 6,
+            "total_calls": 1311
+          },
+          "overlap": {
+            "expected_incremental": {
+              "allocated_service_seconds": 12.513877831253922,
+              "input_tokens": 12440.166666666666,
+              "output_tokens": 146.0
+            },
+            "expected_total_service_seconds": 425.86592253125855,
+            "expected_total_tokens": 593752.1666666666,
+            "found": {
+              "change": 13.666666666666666,
+              "harm": 1.3333333333333333,
+              "repair": 4.5
+            },
+            "harm_recall": 0.2222222222222222,
+            "harms_per_1k_incremental_tokens": 0.10593641166889574,
+            "tied_blocks": 6,
+            "total_calls": 1311
+          },
+          "random": {
+            "expected_incremental": {
+              "allocated_service_seconds": 12.854974558751383,
+              "input_tokens": 12429.9,
+              "output_tokens": 157.8
+            },
+            "expected_total_service_seconds": 426.207019258756,
+            "expected_total_tokens": 593753.7,
+            "found": {
+              "change": 10.4,
+              "harm": 1.5,
+              "repair": 3.15
+            },
+            "harm_recall": 0.25,
+            "harms_per_1k_incremental_tokens": 0.1191639457565719,
+            "tied_blocks": 31,
+            "total_calls": 1311
+          }
+        },
+        "n": 256,
+        "queries": 31
+      },
+      "small": {
+        "all_eligible": {
+          "change": 49,
+          "harm": 11,
+          "repair": 5
+        },
+        "common_history": {
+          "calls": 1280,
+          "empty_outputs": 0,
+          "generation_seconds": 161.28451530006714,
+          "input_tokens": 558205,
+          "limit_reached": 234,
+          "output_tokens": 22633,
+          "service_seconds": 162.2211166000634,
+          "total_tokens": 580838
+        },
+        "eligible": 129,
+        "evidence_beats_all_by_harm_count": false,
+        "incremental_cap_tokens": 13847,
+        "methods": {
+          "cheapest": {
+            "expected_incremental": {
+              "allocated_service_seconds": 2.2719751593767796,
+              "input_tokens": 12658.0,
+              "output_tokens": 134.5
+            },
+            "expected_total_service_seconds": 164.49309175944018,
+            "expected_total_tokens": 593630.5,
+            "found": {
+              "change": 15.5,
+              "harm": 3.0,
+              "repair": 1.5
+            },
+            "harm_recall": 0.2727272727272727,
+            "harms_per_1k_incremental_tokens": 0.2345124096150088,
+            "tied_blocks": 4,
+            "total_calls": 1312
+          },
+          "copy": {
+            "expected_incremental": {
+              "allocated_service_seconds": 2.244352901044446,
+              "input_tokens": 12847.416666666666,
+              "output_tokens": 154.41666666666666
+            },
+            "expected_total_service_seconds": 164.46546950110783,
+            "expected_total_tokens": 593839.8333333334,
+            "found": {
+              "change": 13.25,
+              "harm": 2.3333333333333335,
+              "repair": 0.6666666666666666
+            },
+            "harm_recall": 0.21212121212121213,
+            "harms_per_1k_incremental_tokens": 0.17946187076181566,
+            "tied_blocks": 25,
+            "total_calls": 1312
+          },
+          "evidence": {
+            "expected_incremental": {
+              "allocated_service_seconds": 2.0868372656259453,
+              "input_tokens": 12870.5,
+              "output_tokens": 118.5
+            },
+            "expected_total_service_seconds": 164.30795386568934,
+            "expected_total_tokens": 593827.0,
+            "found": {
+              "change": 14.0,
+              "harm": 3.5,
+              "repair": 2.5
+            },
+            "harm_recall": 0.3181818181818182,
+            "harms_per_1k_incremental_tokens": 0.2694587728077604,
+            "tied_blocks": 6,
+            "total_calls": 1312
+          },
+          "length": {
+            "expected_incremental": {
+              "allocated_service_seconds": 2.1772547468735866,
+              "input_tokens": 12897.5,
+              "output_tokens": 128.0
+            },
+            "expected_total_service_seconds": 164.39837134693698,
+            "expected_total_tokens": 593863.5,
+            "found": {
+              "change": 14.5,
+              "harm": 6.5,
+              "repair": 2.0
+            },
+            "harm_recall": 0.5909090909090909,
+            "harms_per_1k_incremental_tokens": 0.4990211508195463,
+            "tied_blocks": 5,
+            "total_calls": 1312
+          },
+          "overlap": {
+            "expected_incremental": {
+              "allocated_service_seconds": 2.245272804171691,
+              "input_tokens": 12821.25,
+              "output_tokens": 151.25
+            },
+            "expected_total_service_seconds": 164.4663894042351,
+            "expected_total_tokens": 593810.5,
+            "found": {
+              "change": 18.916666666666668,
+              "harm": 4.25,
+              "repair": 2.5
+            },
+            "harm_recall": 0.38636363636363635,
+            "harms_per_1k_incremental_tokens": 0.32761611100404703,
+            "tied_blocks": 7,
+            "total_calls": 1312
+          },
+          "random": {
+            "expected_incremental": {
+              "allocated_service_seconds": 2.2287732084382696,
+              "input_tokens": 12863.1,
+              "output_tokens": 144.6
+            },
+            "expected_total_service_seconds": 164.44988980850167,
+            "expected_total_tokens": 593845.7,
+            "found": {
+              "change": 12.0,
+              "harm": 2.7,
+              "repair": 1.25
+            },
+            "harm_recall": 0.24545454545454548,
+            "harms_per_1k_incremental_tokens": 0.20756936276205631,
+            "tied_blocks": 32,
+            "total_calls": 1312
+          }
+        },
+        "n": 256,
+        "queries": 32
+      }
+    },
+    "hotpot": {
+      "large": {
+        "all_eligible": {
+          "change": 37,
+          "harm": 4,
+          "repair": 12
+        },
+        "common_history": {
+          "calls": 1280,
+          "empty_outputs": 0,
+          "generation_seconds": 433.38472620016546,
+          "input_tokens": 703390,
+          "limit_reached": 220,
+          "output_tokens": 22942,
+          "service_seconds": 434.7087298001861,
+          "total_tokens": 726332
+        },
+        "eligible": 162,
+        "evidence_beats_all_by_harm_count": false,
+        "incremental_cap_tokens": 21875,
+        "methods": {
+          "cheapest": {
+            "expected_incremental": {
+              "allocated_service_seconds": 15.593790156241084,
+              "input_tokens": 20596.0,
+              "output_tokens": 191.5
+            },
+            "expected_total_service_seconds": 450.3025199564272,
+            "expected_total_tokens": 747119.5,
+            "found": {
+              "change": 6.0,
+              "harm": 0.5,
+              "repair": 1.5
+            },
+            "harm_recall": 0.125,
+            "harms_per_1k_incremental_tokens": 0.024052916416115455,
+            "tied_blocks": 8,
+            "total_calls": 1320
+          },
+          "copy": {
+            "expected_incremental": {
+              "allocated_service_seconds": 16.313518839792657,
+              "input_tokens": 20754.8,
+              "output_tokens": 203.31666666666666
+            },
+            "expected_total_service_seconds": 451.0222486399788,
+            "expected_total_tokens": 747290.1166666667,
+            "found": {
+              "change": 9.416666666666666,
+              "harm": 1.8333333333333333,
+              "repair": 2.583333333333333
+            },
+            "harm_recall": 0.4583333333333333,
+            "harms_per_1k_incremental_tokens": 0.08747605343037344,
+            "tied_blocks": 34,
+            "total_calls": 1320
+          },
+          "evidence": {
+            "expected_incremental": {
+              "allocated_service_seconds": 16.69493079061249,
+              "input_tokens": 20766.25,
+              "output_tokens": 186.0
+            },
+            "expected_total_service_seconds": 451.4036605907986,
+            "expected_total_tokens": 747284.25,
+            "found": {
+              "change": 5.0,
+              "harm": 0.25,
+              "repair": 1.75
+            },
+            "harm_recall": 0.0625,
+            "harms_per_1k_incremental_tokens": 0.011931892756147908,
+            "tied_blocks": 11,
+            "total_calls": 1320
+          },
+          "length": {
+            "expected_incremental": {
+              "allocated_service_seconds": 17.18801635208668,
+              "input_tokens": 20763.833333333332,
+              "output_tokens": 204.0
+            },
+            "expected_total_service_seconds": 451.8967461522728,
+            "expected_total_tokens": 747299.8333333334,
+            "found": {
+              "change": 8.5,
+              "harm": 2.0,
+              "repair": 2.0
+            },
+            "harm_recall": 0.5,
+            "harms_per_1k_incremental_tokens": 0.09538419960733505,
+            "tied_blocks": 9,
+            "total_calls": 1320
+          },
+          "overlap": {
+            "expected_incremental": {
+              "allocated_service_seconds": 16.757588785413947,
+              "input_tokens": 20764.333333333332,
+              "output_tokens": 198.16666666666666
+            },
+            "expected_total_service_seconds": 451.46631858560005,
+            "expected_total_tokens": 747294.5,
+            "found": {
+              "change": 9.5,
+              "harm": 0.5,
+              "repair": 3.1666666666666665
+            },
+            "harm_recall": 0.125,
+            "harms_per_1k_incremental_tokens": 0.02385211687537269,
+            "tied_blocks": 10,
+            "total_calls": 1320
+          },
+          "random": {
+            "expected_incremental": {
+              "allocated_service_seconds": 16.441487913120362,
+              "input_tokens": 20759.35,
+              "output_tokens": 194.55
+            },
+            "expected_total_service_seconds": 451.15021771330646,
+            "expected_total_tokens": 747285.9,
+            "found": {
+              "change": 9.25,
+              "harm": 1.0,
+              "repair": 3.0
+            },
+            "harm_recall": 0.25,
+            "harms_per_1k_incremental_tokens": 0.0477238127508483,
+            "tied_blocks": 40,
+            "total_calls": 1320
+          }
+        },
+        "n": 256,
+        "queries": 40
+      },
+      "small": {
+        "all_eligible": {
+          "change": 27,
+          "harm": 3,
+          "repair": 1
+        },
+        "common_history": {
+          "calls": 1280,
+          "empty_outputs": 0,
+          "generation_seconds": 171.81585739989532,
+          "input_tokens": 703390,
+          "limit_reached": 216,
+          "output_tokens": 22590,
+          "service_seconds": 172.89986840001075,
+          "total_tokens": 725980
+        },
+        "eligible": 143,
+        "evidence_beats_all_by_harm_count": false,
+        "incremental_cap_tokens": 19128,
+        "methods": {
+          "cheapest": {
+            "expected_incremental": {
+              "allocated_service_seconds": 2.90454344791245,
+              "input_tokens": 17925.0,
+              "output_tokens": 173.0
+            },
+            "expected_total_service_seconds": 175.8044118479232,
+            "expected_total_tokens": 744078.0,
+            "found": {
+              "change": 8.0,
+              "harm": 0.5,
+              "repair": 0.0
+            },
+            "harm_recall": 0.16666666666666666,
+            "harms_per_1k_incremental_tokens": 0.027627362139462923,
+            "tied_blocks": 10,
+            "total_calls": 1315
+          },
+          "copy": {
+            "expected_incremental": {
+              "allocated_service_seconds": 2.9478064397892316,
+              "input_tokens": 18080.25,
+              "output_tokens": 182.4
+            },
+            "expected_total_service_seconds": 175.84767483979996,
+            "expected_total_tokens": 744242.65,
+            "found": {
+              "change": 5.95,
+              "harm": 1.0833333333333333,
+              "repair": 0.0
+            },
+            "harm_recall": 0.3611111111111111,
+            "harms_per_1k_incremental_tokens": 0.05931961316311341,
+            "tied_blocks": 34,
+            "total_calls": 1315
+          },
+          "evidence": {
+            "expected_incremental": {
+              "allocated_service_seconds": 2.834388242186378,
+              "input_tokens": 18041.666666666668,
+              "output_tokens": 203.08333333333334
+            },
+            "expected_total_service_seconds": 175.73425664219712,
+            "expected_total_tokens": 744224.75,
+            "found": {
+              "change": 7.666666666666667,
+              "harm": 0.0,
+              "repair": 0.0
+            },
+            "harm_recall": 0.0,
+            "harms_per_1k_incremental_tokens": 0.0,
+            "tied_blocks": 11,
+            "total_calls": 1315
+          },
+          "length": {
+            "expected_incremental": {
+              "allocated_service_seconds": 2.8910251281176897,
+              "input_tokens": 18070.0,
+              "output_tokens": 191.0
+            },
+            "expected_total_service_seconds": 175.79089352812844,
+            "expected_total_tokens": 744241.0,
+            "found": {
+              "change": 7.0,
+              "harm": 0.0,
+              "repair": 1.0
+            },
+            "harm_recall": 0.0,
+            "harms_per_1k_incremental_tokens": 0.0,
+            "tied_blocks": 4,
+            "total_calls": 1315
+          },
+          "overlap": {
+            "expected_incremental": {
+              "allocated_service_seconds": 2.8970459645809874,
+              "input_tokens": 18039.833333333332,
+              "output_tokens": 184.5
+            },
+            "expected_total_service_seconds": 175.79691436459174,
+            "expected_total_tokens": 744204.3333333334,
+            "found": {
+              "change": 6.833333333333333,
+              "harm": 0.0,
+              "repair": 0.0
+            },
+            "harm_recall": 0.0,
+            "harms_per_1k_incremental_tokens": 0.0,
+            "tied_blocks": 13,
+            "total_calls": 1315
+          },
+          "random": {
+            "expected_incremental": {
+              "allocated_service_seconds": 2.8876219871846844,
+              "input_tokens": 18088.2,
+              "output_tokens": 176.65
+            },
+            "expected_total_service_seconds": 175.78749038719542,
+            "expected_total_tokens": 744244.85,
+            "found": {
+              "change": 6.7,
+              "harm": 0.75,
+              "repair": 0.25
+            },
+            "harm_recall": 0.25,
+            "harms_per_1k_incremental_tokens": 0.04106247792891811,
+            "tied_blocks": 35,
+            "total_calls": 1315
+          }
+        },
+        "n": 256,
+        "queries": 35
+      }
+    }
+  },
+  "study": "JR1-A"
+}
