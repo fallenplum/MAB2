@@ -36,6 +36,8 @@ python -B score.py --root "$PRIVATE" --models "$MODELS" --out "$OUT"
 python -B audit.py --root "$PRIVATE" --models "$MODELS" --out "$OUT"
 ```
 
+To redraw the figure from the aggregate JSON files in this directory, run `python -B plot.py`. The plot uses only the standard library.
+
 The preparation step uses only training files. One input has fewer than four candidate documents. Retrieval returns all available documents up to four. A and B independently read the same question and retrieved evidence. For any graph the terminal also reads that evidence. The graph does not require information transfer from A to B. The 3B reader sees the identical greedy notes made by the smaller model. Its own direct baseline uses the same 3B weights and quantization.
 
 Only the worker needs a CUDA device. Do not use its internal reader option to bypass the cumulative process limit. A normal restart uses the same public command and checks completed batches. Generation uses left padding, batch 16 for the 0.5B FP16 model and 8 for the 3B NF4 model. Fixed seeds do not guarantee bit-identical results across hardware or package versions. Do not change batching in a resumed run. The two CPU analysis commands use saved traces and local tokenizers. Exact historical durations cannot be regenerated from weights.
