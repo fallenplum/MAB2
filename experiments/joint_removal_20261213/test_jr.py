@@ -1,9 +1,12 @@
 """CPU-only contract tests. Synthetic strings here never enter measured panels."""
 import copy
 from itertools import product
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 
-from checks import check_batch, process_ledger
+from checks import check_batch, process_ledger, verify_panel_receipt
+from prepare import materialize
 from metrics import event, grade, paired, recurrence
 from score import analyze, study_summary
 from worker import CAP, MODELS, READERS, code_id, digest, run_batch
@@ -56,6 +59,16 @@ def grid(n, is_broken):
 
 
 class JR1(unittest.TestCase):
+    def test_real_preparer_receipt_roundtrip(self):
+        rows = [dict(_id="stub", question="City of origin?", context=[["Notes", ["Café."]]], answer="Paris")]
+        with TemporaryDirectory() as tmp:
+            receipt = materialize("hotpot", rows, None, Path(tmp))
+            path = Path(tmp) / "panel.jsonl"
+            verify_panel_receipt(path, receipt["blind_digest"])
+            path.write_bytes(path.read_bytes().replace(b"origin", b"birth"))
+            with self.assertRaisesRegex(ValueError, "prepared panel differs"):
+                verify_panel_receipt(path, receipt["blind_digest"])
+
     def test_event_truth_table(self):
         for truth in product((0, 1), repeat=4):
             values = ["gold" if x else "bad" for x in truth]
