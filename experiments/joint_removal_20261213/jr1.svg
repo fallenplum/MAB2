@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="950" viewBox="0 0 1160 950">
+<title>Joint deletion across two development panels</title>
+<desc>Harm and repair counts, conditional recurrence and expected audit coverage.</desc>
+<rect width="1160" height="950" x="0" y="0" fill="#FFFFFF"/>
+<text x="36" y="43" fill="#162D41" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start">What happens when both messages are removed?</text>
+<text x="36" y="75" fill="#465D6E" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start">JR1   /   Development data   /   256 questions per task   /   All readers see the original passages</text>
+<line x1="36" x2="1124" y1="98" y2="98" stroke="#D1DDE4" stroke-width="1"/>
+<text x="36" y="136" fill="#162D41" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">A    Greedy answers agree under AB, A alone and B alone</text>
+<text x="36" y="165" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">Counts of questions. Removing both messages can turn correct answers into errors or repair errors.</text>
+<text x="36" y="203" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">Task and reader</text>
+<text x="315" y="203" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="end">Agree</text>
+<text x="377" y="203" fill="#B04726" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">Correct to wrong</text>
+<text x="762" y="203" fill="#007665" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">Wrong to correct</text>
+<text x="36" y="236" fill="#162D41" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start">HotpotQA   /   0.5B</text>
+<text x="315" y="236" fill="#162D41" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end">143</text>
+<rect x="377" y="224" width="64.154" height="13" fill="#B04726"/>
+<text x="451.1538461538462" y="236" fill="#B04726" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">3</text>
+<rect x="762" y="224" width="21.385" height="13" fill="#007665"/>
+<text x="793.3846153846154" y="236" fill="#007665" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">1</text>
+<text x="36" y="267" fill="#162D41" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start">HotpotQA   /   3B</text>
+<text x="315" y="267" fill="#162D41" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end">162</text>
+<rect x="377" y="255" width="85.538" height="13" fill="#B04726"/>
+<text x="472.53846153846155" y="267" fill="#B04726" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">4</text>
+<rect x="762" y="255" width="256.615" height="13" fill="#007665"/>
+<text x="1028.6153846153848" y="267" fill="#007665" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">12</text>
+<text x="36" y="298" fill="#162D41" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start">2Wiki   /   0.5B</text>
+<text x="315" y="298" fill="#162D41" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end">129</text>
+<rect x="377" y="286" width="235.231" height="13" fill="#B04726"/>
+<text x="622.2307692307693" y="298" fill="#B04726" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">11</text>
+<rect x="762" y="286" width="106.923" height="13" fill="#007665"/>
+<text x="878.9230769230769" y="298" fill="#007665" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">5</text>
+<text x="36" y="329" fill="#162D41" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start">2Wiki   /   3B</text>
+<text x="315" y="329" fill="#162D41" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end">125</text>
+<rect x="377" y="317" width="128.308" height="13" fill="#B04726"/>
+<text x="515.3076923076924" y="329" fill="#B04726" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">6</text>
+<rect x="762" y="317" width="278.000" height="13" fill="#007665"/>
+<text x="1050.0" y="329" fill="#007665" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">13</text>
+<line x1="36" x2="1124" y1="360" y2="360" stroke="#D1DDE4" stroke-width="1"/>
+<text x="36" y="398" fill="#162D41" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">B    How often did the same harm recur after a new draw?</text>
+<text x="36" y="426" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">0.5B reader. Starts are repeated observations on the same questions. Both comparisons use the same starts.</text>
+<text x="36" y="463" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">Task</text>
+<text x="300" y="463" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="end">Questions</text>
+<text x="377" y="463" fill="#185F9F" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">Redraw final answer only</text>
+<text x="762" y="463" fill="#7952A1" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">Redraw both messages only</text>
+<text x="36" y="499" fill="#162D41" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start">HotpotQA</text>
+<text x="300" y="499" fill="#162D41" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end">10</text>
+<line x1="377" x2="552" y1="493" y2="493" stroke="#E7EFF3" stroke-width="13"/>
+<rect x="377" y="487" width="109.375" height="13" fill="#185F9F"/>
+<text x="567" y="499" fill="#185F9F" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">10/16  (62.5%)</text>
+<line x1="762" x2="937" y1="493" y2="493" stroke="#E7EFF3" stroke-width="13"/>
+<rect x="762" y="487" width="43.750" height="13" fill="#7952A1"/>
+<text x="952" y="499" fill="#7952A1" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">4/16  (25.0%)</text>
+<text x="36" y="538" fill="#162D41" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start">2Wiki</text>
+<text x="300" y="538" fill="#162D41" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="end">12</text>
+<line x1="377" x2="552" y1="532" y2="532" stroke="#E7EFF3" stroke-width="13"/>
+<rect x="377" y="526" width="61.765" height="13" fill="#185F9F"/>
+<text x="567" y="538" fill="#185F9F" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">6/17  (35.3%)</text>
+<line x1="762" x2="937" y1="532" y2="532" stroke="#E7EFF3" stroke-width="13"/>
+<rect x="762" y="526" width="41.176" height="13" fill="#7952A1"/>
+<text x="952" y="538" fill="#7952A1" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">4/17  (23.5%)</text>
+<line x1="36" x2="1124" y1="574" y2="574" stroke="#D1DDE4" stroke-width="1"/>
+<text x="36" y="613" fill="#162D41" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start">C    Expected harms found under the same audit budget</text>
+<text x="36" y="641" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">0.5B reader. One audit per price block. Values average over all tied choices. No gold answer is used for selection.</text>
+<text x="377" y="682" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">HotpotQA    35 audits, 3 harms</text>
+<text x="36" y="716" fill="#162D41" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">Shared evidence words</text>
+<text x="387.0" y="716" fill="#185F9F" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">0.00</text>
+<text x="36" y="747" fill="#162D41" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">Random</text>
+<rect x="377" y="735" width="26.250" height="12" fill="#465D6E"/>
+<text x="413.25" y="747" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">0.75</text>
+<text x="36" y="778" fill="#162D41" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">Lowest token price</text>
+<rect x="377" y="766" width="17.500" height="12" fill="#465D6E"/>
+<text x="404.5" y="778" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">0.50</text>
+<text x="36" y="809" fill="#162D41" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">Longest messages</text>
+<text x="387.0" y="809" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">0.00</text>
+<text x="36" y="840" fill="#162D41" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">All-word overlap</text>
+<text x="387.0" y="840" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">0.00</text>
+<text x="36" y="871" fill="#162D41" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">Both copy the answer</text>
+<rect x="377" y="859" width="37.917" height="12" fill="#465D6E"/>
+<text x="424.9166666666667" y="871" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">1.08</text>
+<text x="762" y="682" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">2Wiki    32 audits, 11 harms</text>
+<rect x="762" y="704" width="122.500" height="12" fill="#185F9F"/>
+<text x="894.5" y="716" fill="#185F9F" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">3.50</text>
+<rect x="762" y="735" width="94.500" height="12" fill="#465D6E"/>
+<text x="866.5" y="747" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">2.70</text>
+<rect x="762" y="766" width="105.000" height="12" fill="#465D6E"/>
+<text x="877.0" y="778" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">3.00</text>
+<rect x="762" y="797" width="227.500" height="12" fill="#465D6E"/>
+<text x="999.5" y="809" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">6.50</text>
+<rect x="762" y="828" width="148.750" height="12" fill="#465D6E"/>
+<text x="920.75" y="840" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">4.25</text>
+<rect x="762" y="859" width="81.667" height="12" fill="#465D6E"/>
+<text x="853.6666666666666" y="871" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">2.33</text>
+<line x1="36" x2="1124" y1="899" y2="899" stroke="#D1DDE4" stroke-width="1"/>
+<text x="36" y="930" fill="#465D6E" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">These are offline diagnostic counts. Finding a harmful deletion does not by itself correct the answer.</text>
+</svg>
