@@ -1,0 +1,73 @@
+{
+  "actual_research": {
+    "calls": 16896,
+    "empty_outputs": 0,
+    "generation_seconds": 2452.360881600005,
+    "input_tokens": 8410474,
+    "limit_reached": 1469,
+    "output_tokens": 181536,
+    "service_seconds": 2467.6346988000732,
+    "total_tokens": 8592010
+  },
+  "attempts": [
+    {
+      "elapsed_seconds": 1725.75,
+      "model": "Qwen2.5-0.5B-Instruct",
+      "reader": "small",
+      "status": "complete"
+    },
+    {
+      "elapsed_seconds": 1151.5780000000086,
+      "model": "Qwen2.5-3B-Instruct",
+      "reader": "large",
+      "status": "complete"
+    }
+  ],
+  "cap_seconds": 10800,
+  "development_only": true,
+  "gpu_process_hours": 0.7992577777777802,
+  "process_seconds": 2877.3280000000086,
+  "screens": {
+    "large_greedy": "failed_support_screen",
+    "sampling": "direction_supported",
+    "small_greedy": "failed_support_screen"
+  },
+  "selection": {
+    "2wiki": {
+      "eligible_groups": 166941,
+      "excluded_rows": 512,
+      "panel_size": 256,
+      "prepare_seconds": 25.990257800003747,
+      "questions_with_aliases": 85,
+      "retrieved_counts": {
+        "4": 256
+      },
+      "source_rows": 167454
+    },
+    "hotpot": {
+      "eligible_groups": 86583,
+      "excluded_rows": 3856,
+      "panel_size": 256,
+      "prepare_seconds": 13.721202699991409,
+      "questions_with_aliases": 0,
+      "retrieved_counts": {
+        "2": 1,
+        "4": 255
+      },
+      "source_rows": 90447
+    }
+  },
+  "software": {
+    "large": {
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "torch": "2.4.1+cu121",
+      "transformers": "4.51.3"
+    },
+    "small": {
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "torch": "2.4.1+cu121",
+      "transformers": "4.51.3"
+    }
+  },
+  "study": "JR1"
+}
