@@ -1,0 +1,80 @@
+{
+  "budget": {
+    "attempts": [
+      {
+        "batch": 16,
+        "elapsed_seconds": 233.76600000000326,
+        "model": "Qwen2.5-0.5B-Instruct",
+        "reader": "small",
+        "returncode": 0,
+        "status": "complete"
+      },
+      {
+        "batch": 8,
+        "elapsed_seconds": 778.1410000000033,
+        "model": "Qwen2.5-3B-Instruct",
+        "reader": "large",
+        "returncode": 0,
+        "status": "complete"
+      }
+    ],
+    "cap_seconds": 10800,
+    "prior_seconds": 3450.1879999999946
+  },
+  "combined_gpu_process_hours": 1.2394708333333337,
+  "combined_process_seconds": 4462.095000000001,
+  "development_only": true,
+  "measured": {
+    "calls": 5120,
+    "empty_outputs": 0,
+    "generation_seconds": 965.0945451999723,
+    "input_tokens": 2620518,
+    "limit_reached": 477,
+    "output_tokens": 57614,
+    "service_seconds": 967.7077917997376,
+    "total_tokens": 2678132
+  },
+  "process_seconds": 1011.9070000000065,
+  "screens": {
+    "large_below_direct_and_mask_both": true,
+    "larger_loss_on_large_both": false
+  },
+  "selection": {
+    "2wiki": {
+      "eligible_groups": 166685,
+      "excluded_rows": 768,
+      "panel_size": 256,
+      "prepare_seconds": 11.95292640000116,
+      "questions_with_aliases": 88,
+      "retrieved_counts": {
+        "4": 256
+      },
+      "source_rows": 167454
+    },
+    "hotpot": {
+      "eligible_groups": 86327,
+      "excluded_rows": 4112,
+      "panel_size": 256,
+      "prepare_seconds": 8.200158999999985,
+      "questions_with_aliases": 0,
+      "retrieved_counts": {
+        "2": 2,
+        "4": 254
+      },
+      "source_rows": 90447
+    }
+  },
+  "software": {
+    "large": {
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "torch": "2.4.1+cu121",
+      "transformers": "4.51.3"
+    },
+    "small": {
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "torch": "2.4.1+cu121",
+      "transformers": "4.51.3"
+    }
+  },
+  "study": "JR2"
+}
